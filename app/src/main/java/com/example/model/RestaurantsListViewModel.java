@@ -9,7 +9,6 @@ public class RestaurantsListViewModel extends ViewModel {
     public ArrayList<Restaurant> getRestaurantList() {
         return restaurantList;
     }
-
     public void addRestaurant(Restaurant restaurant) {
         restaurantList.add(restaurant);
     }
@@ -18,3 +17,4 @@ public class RestaurantsListViewModel extends ViewModel {
         restaurantList.clear();
     }
 }
+

@@ -39,8 +39,11 @@ public class AddRestaurantActivity extends AppCompatActivity {
         // Handle Add button click
         buttonAdd.setOnClickListener(v -> {
             String name = editTextName.getText().toString().trim();
+            String phone = editTextName.getText().toString().trim();
+            String web = editTextName.getText().toString().trim();
+
             if (!name.isEmpty()) {
-                viewModel.addRestaurant(new Restaurant(name, "Unknown address", false, false, false));
+                viewModel.addRestaurant(new Restaurant(name, phone, web,"Unknown address", false, false, false));
                 editTextName.setText("");
             } else {
                 editTextName.setError("Name is required");
